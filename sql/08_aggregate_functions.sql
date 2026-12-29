@@ -1,0 +1,7 @@
+SELECT
+    COUNT(*) AS total_employees,
+    SUM(salary) AS total_salary,
+    ROUND(AVG(salary), 2) AS average_salary,
+    MAX(salary) AS highest_salary,
+    MIN(salary) AS lowest_salary
+FROM employees;
